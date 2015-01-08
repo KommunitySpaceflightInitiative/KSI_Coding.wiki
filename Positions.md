@@ -26,6 +26,8 @@ This person is in charge of creating our app and making sure it can properly ret
 ## Head of Manufacturing: [/u/ppp475](http://www.reddit.com/user/ppp475)
 This person is responsible for sourcing materials and equipment for the manufacture of the SC. This includes materials for custom parts and off the shelf components. They are the point of contact for material suppliers.
 
+## _Treasurer_
+This person/s is/are responsible for keeping track of all the finance in and out. all requests for funds must go through here. They are accountable for any money. Detailed requests and records are required here as we will have backers to answer to should something go wrong. They are the point of contact for the banks/crowd funding campaign/sources of money.
 
 ### Key
 _Open_
