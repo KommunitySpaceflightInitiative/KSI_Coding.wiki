@@ -1,0 +1,2 @@
+# What is KSI?
+The Kommunity Spaceflight Initiative (KSI) is a group of people of all disciplines with the common goal of sending a Satellite to Lunar orbit. "All disciplines" means engineers, programmers, CAD designers and a lot others. We even have a PR division!
