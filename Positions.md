@@ -7,7 +7,7 @@ This person is responsible for overviewing the creation of, managing and moderat
 ### * _Head of Reddit_
 This person is responsible for moderating the subreddit, ensuring the Reddit is kept on task, releasing updates on Reddit and keeping the subreddit up to date.
 ### * _Head of Advertising_
-This person is in charge of creating ads and sending posting them 
+This person is in charge of creating ads and posting them.
 ### * Head of GitHub: [/u/nmk456](http://www.reddit.com/user/nmk456)
 This person is in charge of maintaining the GitHub page and wiki.
 
