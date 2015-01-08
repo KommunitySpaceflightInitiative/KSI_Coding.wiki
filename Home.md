@@ -1,0 +1,1 @@
+Welcome to the KSI wiki! Here you can find information about our organization.
