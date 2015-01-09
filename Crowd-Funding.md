@@ -26,7 +26,7 @@
 * You can add a 140 character message to the text file.
 
 ### $5
-* You get a raffle ticket for the tier 1 draw. Unlimited tickets available. More tickets that are bought the more copies of kerbals we will give away. (100 tickets = 1 copy of KSP)
+* You get a raffle ticket for the tier 1 draw. Unlimited tickets available. (100 tickets = 1 copy of KSP)
 
 ### $10
 * Tier 2 draw. 500 Tickets available
@@ -35,7 +35,7 @@
 * A YouTube video to you from a member of the team thanking you personally.
 
 ### $25
-* T-shirt.
+* A t-shirt with the KSI logo.
 
 ### $30
 * Tier 3 draw.
@@ -44,7 +44,7 @@
 * Tier 4 draw.
 
 ### $50
-* Sweatshirt. 
+* A sweatshirt with the KSI logo. 
 
 ### $75
 * You get to add 5MB of data to our time capsule memory card. Any format or file you want. It can be a short video, an image, a poem or your best fan fiction.
@@ -53,19 +53,19 @@
 * You can designate a target on our orbital track which we will image for you and send you the file without releasing it to the public. The image is yours to do with as you please. It will be taken at the maximum ground resolution we are capable of.
 
 ### $250
-* ¼ scale Shapeways model of the cubesat. the sat as seen in flight configuration.
+* ¼ scale Shapeways model of the cubesat. The sat as seen in flight configuration.
 
 ### $350
 * ½ scale model
 
 ### $500
-* ¾ size flight model from shapeways.
+* ¾ size flight model from Shapeways.
 
 ### $750
 * Full size model.
 
 ### $1000
-* A 10 second video all for yourself! The ground resolution per pixel will be lower than a still image but you get a full 10 seconds of the orbit just for you. 1080p@30fps
+* A 10 second video all for yourself! The ground resolution per pixel will be lower than a still image but you get a full 10 seconds of the orbit just for you. 1080p@30 FPS
 
 ### $2000
 * Come see the sat before its put on the rocket stack. A chance to see a piece of flight hardware before it goes to the moon and to meet the team behind it. Includes flights. International flights will encour a little extra depending on available flights.
