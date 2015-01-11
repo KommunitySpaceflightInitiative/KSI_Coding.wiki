@@ -10,5 +10,5 @@ Because, simply put, this will be a tremendous undertaking for planetary science
 Thanks to our hitchhiking on the back of Griffin, the whole mission will cost approximately $600,000 to fly. Approximately $21,000 is devoted just to LIS-­1, and the rest covers the cost of payload integration and launch.
 ## How can I help?
 There's a bunch of ways you can help us put a satellite in orbit around the moon:
-* Donate! We’ve got $600,000 to raise, and every penny can and will count.
-* Join)the)team! If)you’ve)got)some)awesome)skills(like)CAD)modeling,)experience)with)milling)aluminum,)a)ham)radio)license,)the)like),)message)either)/u/ProjectThoth)or)/u/President_Raptor)on)Reddit)for)the)chance)to)get)interviewed.
+* Donate! We've got $600,000 to raise, and every penny can and will count.
+* Join the team! If you've got some awesome skills like CAD modeling, experience with milling aluminum, a ham radio license, the like, message either /u/ProjectThoth or /u/President_Raptor on Reddit for the chance to get interviewed.
