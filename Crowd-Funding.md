@@ -20,22 +20,16 @@
 ### Any donation: Your name will be saved to a text file sent on the satellite and also on our website.
 
 ### $1
-* A BIG Thank You for supporting us.
-
-### $3
-* You can add a 140 character message to the text file.
+* Our eternal thanks and that warm fuzzy feeling you get from helping someone out
 
 ### $5
-* You get a raffle ticket for the tier 1 draw. Unlimited tickets available. (100 tickets = 1 copy of KSP)
-
-### $10
-* Tier 2 draw. 500 Tickets available
+* You can add a 140 character message to the text file that will be included in the sat's memory
 
 ### $15
-* A YouTube video to you from a member of the team thanking you personally.
+* A YouTube video to you from a member of the team thanking you personally (Only 100 available)
 
 ### $25
-* A t-shirt with the KSI logo.
+* A t-shirt with our Logo on. Be the coolest kid in your area by showing off how you helped advance access to space. Ships anywhere that is allowed by UPS
 
 ### $30
 * Tier 3 draw.
@@ -44,7 +38,7 @@
 * Tier 4 draw.
 
 ### $50
-* A sweatshirt with the KSI logo. 
+* Sweatshirt with our logo on it! Be the warmest kid in your area by showing off how you helped advance access to space
 
 ### $75
 * You get to add 5MB of data to our time capsule memory card. Any format or file you want. It can be a short video, an image, a poem or your best fan fiction.
